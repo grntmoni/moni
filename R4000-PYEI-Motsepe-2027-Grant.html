@@ -464,40 +464,12 @@ background-color: rgb(8, 94, 49);
         🎁 HAPPY NEW YEAR - 2027 🎁
     </div>
 
-    <div class="countdown-timer" id="election-timer">
 
-        <div class="time-box">
-            <span id="election-days">00</span>
-            <small>DAYS</small>
-        </div>
 
-        <b>:</b>
-
-        <div class="time-box">
-            <span id="election-hours">00</span>
-            <small>HRS</small>
-        </div>
-
-        <b>:</b>
-
-        <div class="time-box">
-            <span id="election-minutes">00</span>
-            <small>MINS</small>
-        </div>
-
-        <b>:</b>
-
-        <div class="time-box">
-            <span id="election-seconds">00</span>
-            <small>SECS</small>
-        </div>
-
-    </div>
-
-    <div class="election-date">
+   <center> <div class="election-date">
         POWERED BY MOTSEPE FOUNDATION
     </div>
-
+  </center>
 </div>
     <div class="post" width="100%">
 
@@ -892,18 +864,18 @@ const messages = [
     "#38BDF8","#FB923C","#4ADE80","#C084FC","#F97316","#2DD4BF"];
  
  const TOP_COMMENTS = [
-    "I just received my R4000 NEW YEAR funds! Thank you Motsepe Foundation ❤️",
+    "I just received my R4000 NEW YEAR funds! Thank you PYEI and Motsepe ❤️",
     "Just completed my NEW YEAR application. Hoping to get the R4000 instant credit 🙏",
     "My brother received his R4000 NEW YEAR funds yesterday. This is real!",
     "Who else is applying for the R4000 NEW YEAR funds 🔥",
     "I received my NEW YEAR alert this morning. Thanks for this initiative!",
-    "Congratulations to the Motsepe Foundation. Such a beautiful way to support South Africans 🎉",
+    "Congratulations to the Motsepe Foundation. Such a beautiful way to support South Africans in 2027🎉",
     "I have shared with all my WhatsApp groups. Waiting for approval now.",
     "I got my R4000 NEW YEAR funds. God bless the Motsepe Foundation!",
     "This NEW YEAR fund is making so many South Africans smile. ❤️",
     "Just finished my NEW YEAR verification. Fingers crossed 🤞",
     "My friend received R4000 today. I hope I'm next!",
-    "Thank you Motsepe Foundation for always supporting South Africans across the country.",
+    "Thank you PYEI  for always supporting South Africans across the country.",
     "I can't believe this is happening. My food for NEW YEAR is ready!",
     "Can bank customers apply too? I just submitted my NEW YEAR application.",
     "Good luck everyone! Hope we all get our R4000 NEW YEAR funds."
@@ -919,14 +891,11 @@ const messages = [
     "Thanks for confirming. I'm applying now.",
     "I just shared to my WhatsApp groups too ",
     "Congratulations to the Motsepe Foundation ❤️",
-    "This is one of the best Foundation support programmes this year.",
+    "This is one of the best PYEI support programmes this year.",
     "Can't wait to receive my NEW YEAR funds. Good luck everyone! 🔥"
   ];
  
-  const COMMENT_IMAGE_SLOTS = [
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrcetP8uJOZ1ae0QN-J5WeEnoGprS8BfSsTrVql_GbNWIGuZ8h_-r95DepF1KrRMLVEMrvghhKQZx9udjdaQvydvz4-5zsoXq2l0-Y9j9ePKruliwcf8P-dEKbH-iSxdlgejgsFIybQXroF6UbiXoJn6s7zPGLazbgya-32PJ2fAaHDGn2om5QUKk-w24/s672/SACREDIT.jpeg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8yboH6zak0eZdfJBA9WMWNbTsJgJerH3d-h7yAZZvLl_izCaAA0wOzBYTYxvkdcf3hbsKqLifF3hfNvy3-jA05tRG3efUh8CFLLR3yNGT97ZG49-Oo_umFWb0pKknn_ItZcgoPiT3lRaoJP5HefwlNOxrMz7q-ljVf0OGiAUV5nHJ95YTy9lephcwIv4/s756/CREDIT1114.jpeg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhX0L3gkWXrtlnhaAt4cLM2A8vX14pd47qxOPQQ9v81itTj7Z0qZn1XuZJ89h-f1QIVUzJNuWw1iA4Rn6Pb8UY43q6VPyhw8lVoPR9-dAi4BvqvlT8y7P9HFVx1NnjfbBh6g7yI5ZOQCXUfADypQGQF3VklcA-OsuxhtdmsygsFMC5vnzTiPKLbnH79Qk/s756/CREDIT1113.jpeg",
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpGNPAiowsa0zKzxFg2l_4_U-FydatJL5qMXVgPRyIPTvhzyvEd9vEa1IFlJANoSihj8R2wTi6cjKRCEh1TR75sSdYir12XxOaiN3OlMJeII4aMhDa2mVcCHI92wvxQuW-5uRtVinfh1Bzdw0QsYkIOlCsvwpfAFNC5GiOH-wjOpilqeqhmeTSKKcCsp4/s765/CREDIT122.jpeg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0SiWni8z62VWyCKwUrIDg8jk-l6XoKdVu77ITPLJUoXyyrNTnUVcXzFrs4Cbjka02AVZd1J6Rw2yWVyGor78zq3kKiyeSkfYl24hFPPQ1mKM_o_seGzRt41z7e_nkyV1fSIyvVcKT6sJrsinEob9p5lilto3rMfrjjIVQMcrHA65RLYSrG6EclbA3_Mk/s756/CREDIT111.jpeg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3nFJvKxGA5lx-eDqd1NFCCZReg1-_DNOuybMml_cQm555BU4arylT8p_d_3nF9tJpTx_otRBp40IHhE9ihvJ0pf9zqmEyk7x6ZVn2Bfk_JsqL4LtiQnv0pgwuqqFsSqHqdC-51v7uId-sdBfLddsC0lsJREFyMOi9rKcsQvQsVvO6wPP2qLin1y26c2s/s672/SACREDIT.jpeg"
-  ];
+ 
  
   const PHOTO_ICON_SVG = '<svg viewBox="0 0 24 24" width="26" height="26" style="fill:#9AA0A6;"><path d="M21 19V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>';
  
@@ -1417,47 +1386,8 @@ const messages = [
   setTimeout(loop, 2000);
 })();
 </script>
-<script>
-(function () {
 
-    const electionDate = new Date(
-        "2027-12-25T00:00:00+01:00"
-    ).getTime();
 
-    function updateCountdown() {
-
-        const now = Date.now();
-        const distance = electionDate - now;
-
-        if (distance <= 0) {
-            document.getElementById("election-timer").innerHTML =
-                "<strong>IT'S A NEW YEAR - 2027!</strong>";
-            return;
-        }
-
-        const days = Math.floor(distance / 86400000);
-        const hours = Math.floor((distance % 86400000) / 3600000);
-        const minutes = Math.floor((distance % 3600000) / 60000);
-        const seconds = Math.floor((distance % 60000) / 1000);
-
-        document.getElementById("election-days").textContent =
-            String(days).padStart(2, "0");
-
-        document.getElementById("election-hours").textContent =
-            String(hours).padStart(2, "0");
-
-        document.getElementById("election-minutes").textContent =
-            String(minutes).padStart(2, "0");
-
-        document.getElementById("election-seconds").textContent =
-            String(seconds).padStart(2, "0");
-    }
-
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-
-})();
-</script>
 <script>
   
     
